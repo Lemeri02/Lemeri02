@@ -7,7 +7,7 @@
 
 - [<img align="left" alt="LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />LinkedIn](https://www.linkedin.com/in/iremel/) <br />
 
-- [<img align="left" alt="HH.RU" width="22px" src="" />HH.RU]([https://www.linkedin.com/in/iremel/](https://hh.ru/resume/3878d86fff118207530039ed1f3359394c6f42)) <br />
+- [HH.RU]([https://www.linkedin.com/in/iremel/](https://hh.ru/resume/3878d86fff118207530039ed1f3359394c6f42)) <br />
 
 
 <!--
